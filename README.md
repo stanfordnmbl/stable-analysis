@@ -103,8 +103,9 @@ The `stable_scores.csv` file combines the input csv data (demographics and raw f
 
 ## Citing This Work
 
-We invite you to cite our [Zenodo dataset](https://doi.org/10.5281/zenodo.13788592).
+We invite you to cite both our [bioRxiv preprint](https://doi.org/10.64898/2026.09.16.750744) and our [Zenodo dataset](https://doi.org/10.5281/zenodo.22286164).
 
+> Heigold H, Ruth PS, Muccini J, Lee D, Barta S, Rodrigues A, et al. StaBLE: digital metrics capture balance performance across a wide spectrum of balance tasks and abilities. bioRxiv \[Preprint]. 2026. doi: 10.64898/2026.09.16.750744
 
-> H. Heigold, et al., “Stanford Balance Level Evaluation (StaBLE) digital metrics of balance performance across a wide spectrum of balance tasks and abilities.” Zenodo, Sept. 3, 2026. doi:10.5281/zenodo.22286165
+> Heigold H, Ruth PS, Muccini J, Lee D, Barta S, Rodrigues A, et al. Stanford Balance Level Evaluation (StaBLE) digital metrics of balance performance across a wide spectrum of balance tasks and abilities. Zenodo; 2026. doi:10.5281/zenodo.22286165
 
